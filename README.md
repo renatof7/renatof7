@@ -40,9 +40,9 @@
 
 ## Selected Projects
 
-- **Inteligência Executiva — Financial Lakehouse:** Medallion pipeline (Bronze → Silver → Gold) unifying financial data from 3 companies: 8,838 records in Silver, deduplicated by source ID, with non-conforming rows quarantined instead of discarded. Daily automated run; Gold is published as Parquet only after 19 validation checks pass. Built with Python, SQL, DuckDB, dbt, Parquet, Cloudflare R2 and GitHub Actions.
+- **Inteligência Executiva — Financial Lakehouse:** Medallion pipeline (Bronze → Silver → Gold) unifying financial data from 3 companies: 8,836 records in Silver, deduplicated by source ID, with non-conforming rows quarantined instead of discarded. Daily automated run; Gold is published as Parquet only after 19 validation checks pass. Built with Python, SQL, DuckDB, dbt, Parquet, Cloudflare R2 and GitHub Actions.
 - **Lili IA — WhatsApp AI Sales Agent:** Production pre-sales agent qualifying real-estate leads on WhatsApp in ~0.3–0.4s per reply. The LLM proposes, deterministic code decides on money: housing-program eligibility, lead scoring and SLAs are never left to the model. Guardrails include prompt-injection blocking, LGPD opt-out and a CRM handover note, covered by a pytest suite. Built with Python, FastAPI, Groq (Claude fallback), tool calling, PostgreSQL and Redis.
-- **ssdai — Local vs. Cloud LLM Router & Benchmark:** Go CLI (stdlib only) that benchmarks and routes coding-agent tasks between a local model (`qwen2.5-coder-3b-instruct`) and the cloud (`openai/gpt-oss-20b` on Groq) across 6 experimental conditions: heuristics, in-context learning (few-shot), cascade and a token-budget gate (TPM / TPD). Reproducible evaluation with JSONL results, a metadata sidecar (dataset hash and seed) and USD cost accounting. → [renatof7/gui_ia](https://github.com/renatof7/gui_ia)
+- **ssdai — Local vs. Cloud LLM Router & Benchmark:** Go CLI (stdlib only) that benchmarks and routes coding-agent tasks between a local model (`qwen2.5-coder-3b-instruct`) and the cloud (`openai/gpt-oss-20b` on Groq) across 4 experimental conditions: heuristics, in-context learning (few-shot), cascade and a token-budget gate (TPM / TPD). Reproducible evaluation with JSONL results, a metadata sidecar (dataset hash and seed) and USD cost accounting. → [renatof7/gui_ia](https://github.com/renatof7/gui_ia)
 
 ---
 
